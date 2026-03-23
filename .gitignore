@@ -1,0 +1,7 @@
+node_modules
+dist
+eraser.py
+wrangler.toml
+.env
+earaser copy 5.py
+.gitignore

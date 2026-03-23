@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        @apply bg-black text-white font-mono overflow-hidden;
+    }
+}
+
+.terminal-glow {
+    text-shadow: 0 0 5px #FF003C, 0 0 10px #FF003C;
+}
+
+.brutalist-border {
+    border: 4px solid #FF003C;
+    box-shadow: 8px 8px 0px #E056FD;
+}
+
+.scanlines {
+    background: linear-gradient(to bottom,
+            rgba(18, 16, 16, 0) 50%,
+            rgba(0, 0, 0, 0.25) 50%);
+    background-size: 100% 4px;
+    z-index: 50;
+    pointer-events: none;
+}
+
+* {
+    cursor: crosshair !important;
+}
